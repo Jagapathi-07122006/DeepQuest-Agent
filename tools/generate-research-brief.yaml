@@ -1,0 +1,11 @@
+name: generate-research-brief
+description: Generate a traceable research brief from a question and supplied source notes.
+inputs:
+  request:
+    type: object
+    required: true
+outputs:
+  valid:
+    type: boolean
+  brief:
+    type: object

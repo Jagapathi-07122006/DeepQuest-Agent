@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: deepquest-agent
+version: "1.0.0"
+description: "A deterministic research question planner and evidence organizer for user-provided source notes."
+tools:
+  - decompose-research-question
+  - organize-source-evidence
+  - generate-research-brief
+skills:
+  - traceable-research-workflow

@@ -1,0 +1,12 @@
+name: organize-source-evidence
+description: Retrieve candidate sentences with lexical overlap and preserve source identifiers.
+inputs:
+  question:
+    type: string
+    required: true
+  sources:
+    type: array
+    required: true
+outputs:
+  candidate_evidence:
+    type: array

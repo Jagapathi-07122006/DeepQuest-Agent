@@ -1,0 +1,9 @@
+name: decompose-research-question
+description: Turn a supplied research question into investigation subquestions.
+inputs:
+  question:
+    type: string
+    required: true
+outputs:
+  subquestions:
+    type: array

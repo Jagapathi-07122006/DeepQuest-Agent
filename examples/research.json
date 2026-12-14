@@ -1,0 +1,13 @@
+{
+  "question": "What factors influence urban air quality?",
+  "sources": [
+    {
+      "id": "notes-01",
+      "notes": "Traffic emissions contribute to urban air pollution. Green spaces can affect local environmental conditions."
+    },
+    {
+      "id": "notes-02",
+      "notes": "Weather patterns can influence pollutant concentration in cities."
+    }
+  ]
+}
